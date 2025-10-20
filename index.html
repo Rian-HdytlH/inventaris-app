@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Inventaris Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inventaris Barang</h1>
+
+        <div class="form-container">
+            <h2>Tambah Item Baru</h2>
+            <form id="inventory-form">
+                <label for="item-name">Nama Barang:</label>
+                <input type="text" id="item-name" required>
+
+                <label for="item-quantity">Jumlah:</label>
+                <input type="number" id="item-quantity" min="1" required>
+
+                <button type="submit">Tambah ke Inventaris</button>
+            </form>
+        </div>
+
+        <hr>
+
+        <div class="list-container">
+            <h2>Daftar Inventaris</h2>
+            <table id="inventory-table">
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Nama Barang</th>
+                        <th>Jumlah</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
